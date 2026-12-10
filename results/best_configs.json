@@ -1,0 +1,267 @@
+{
+  "Lasso": {
+    "alpha": 0.01,
+    "max_iter": 3000,
+    "random_state": 42
+  },
+  "ElasticNet": {
+    "alpha": 0.01,
+    "l1_ratio": 0.5,
+    "max_iter": 3000,
+    "random_state": 42
+  },
+  "HuberRegressor": {
+    "epsilon": 1.35,
+    "alpha": 0.01,
+    "max_iter": 500
+  },
+  "KNN": {
+    "n_neighbors": 31,
+    "weights": "distance",
+    "metric": "manhattan",
+    "n_jobs": -1
+  },
+  "SVR": {
+    "C": 2.5,
+    "epsilon": 0.2,
+    "gamma": "scale",
+    "kernel": "rbf"
+  },
+  "ExtraTrees": {
+    "n_estimators": 200,
+    "max_depth": 16,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": 0.7,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "GradientBoosting": {
+    "n_estimators": 200,
+    "learning_rate": 0.020846957895078073,
+    "max_depth": 6,
+    "subsample": 0.8,
+    "min_samples_leaf": 5,
+    "random_state": 42
+  },
+  "XGBoost": {
+    "n_estimators": 350,
+    "learning_rate": 0.020846957895078073,
+    "max_depth": 7,
+    "subsample": 0.9497327922401265,
+    "colsample_bytree": 0.7637017332034828,
+    "reg_alpha": 0.004705059281907645,
+    "reg_lambda": 0.03549878832196503,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": 0
+  },
+  "LightGBM": {
+    "n_estimators": 200,
+    "learning_rate": 0.030678895924589226,
+    "num_leaves": 23,
+    "max_depth": 8,
+    "subsample": 0.8295835055926347,
+    "colsample_bytree": 0.7873687420594125,
+    "reg_alpha": 0.18332660870188128,
+    "reg_lambda": 0.02621087878265441,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1
+  },
+  "AR": {
+    "order": [
+      2,
+      0,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "use_exog": false
+  },
+  "MA": {
+    "order": [
+      0,
+      0,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "use_exog": false
+  },
+  "ARMA": {
+    "order": [
+      1,
+      0,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "use_exog": false
+  },
+  "ARIMA": {
+    "order": [
+      1,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "use_exog": false
+  },
+  "SARIMA": {
+    "order": [
+      1,
+      0,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      0,
+      1,
+      7
+    ],
+    "use_exog": false
+  },
+  "SARIMAX": {
+    "order": [
+      1,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "use_exog": true
+  },
+  "Prophet": {
+    "changepoint_prior_scale": 0.05
+  },
+  "MLP": {
+    "arch": "MLP",
+    "hidden_size": 64,
+    "dropout": 0.10514612357395062,
+    "lr": 0.0028425398939327107,
+    "max_epochs": 20,
+    "patience": 4,
+    "seed": 42
+  },
+  "LSTM": {
+    "arch": "LSTM",
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.10514612357395062,
+    "lr": 0.0028425398939327107,
+    "max_epochs": 20,
+    "patience": 4,
+    "seed": 42
+  },
+  "GRU": {
+    "arch": "GRU",
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.10514612357395062,
+    "lr": 0.0028425398939327107,
+    "max_epochs": 8,
+    "patience": 2,
+    "seed": 42
+  },
+  "BiLSTM": {
+    "arch": "BiLSTM",
+    "hidden_size": 64,
+    "num_layers": 1,
+    "dropout": 0.2829984854528512,
+    "lr": 0.0014615606853189008,
+    "max_epochs": 8,
+    "patience": 2,
+    "seed": 42
+  },
+  "1D-CNN": {
+    "arch": "CNN1D",
+    "hidden_size": 32,
+    "dropout": 0.11452090304204987,
+    "lr": 0.002360402441719114,
+    "max_epochs": 8,
+    "patience": 2,
+    "seed": 42
+  },
+  "Transformer": {
+    "arch": "Transformer",
+    "hidden_size": 64,
+    "num_layers": 1,
+    "dropout": 0.13900466011060914,
+    "lr": 0.0006612372870684138,
+    "max_epochs": 8,
+    "patience": 2,
+    "seed": 42
+  },
+  "PatchTST": {
+    "arch": "PatchTST",
+    "hidden_size": 64,
+    "dropout": 0.2829984854528512,
+    "lr": 0.0014615606853189008,
+    "max_epochs": 8,
+    "patience": 2,
+    "seed": 42
+  },
+  "CNN-LSTM": {
+    "arch": "CNN_LSTM",
+    "hidden_size": 64,
+    "dropout": 0.2829984854528512,
+    "lr": 0.0014615606853189008,
+    "max_epochs": 8,
+    "patience": 2,
+    "seed": 42
+  },
+  "ARIMA-WOA-LSTM": {
+    "ts_type": "ARIMA",
+    "dl_arch": "LSTM",
+    "use_woa": true,
+    "seed": 42
+  },
+  "SARIMA-BiLSTM": {
+    "ts_type": "ARIMA",
+    "dl_arch": "BiLSTM",
+    "use_woa": false,
+    "seed": 42
+  },
+  "VotingRegressor": {
+    "weights": [
+      1,
+      1,
+      1
+    ]
+  },
+  "StackingRegressor": {
+    "final_alpha": 1.0
+  },
+  "Bagging_DT": {
+    "n_estimators": 80,
+    "max_samples": 0.8,
+    "max_depth": 12
+  },
+  "AdaBoost": {
+    "n_estimators": 80,
+    "learning_rate": 0.05,
+    "loss": "linear"
+  }
+}
